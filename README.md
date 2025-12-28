@@ -57,3 +57,34 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## ⚙️ Framework Overview
+
+This project is built using **Angular** and follows a **component-based architecture**.
+The application is structured into reusable components to ensure clean code and easy maintenance.
+
+### Key Concepts Used
+
+* Angular components
+* Routing for page navigation
+* Data binding and interpolation
+* Modular project structure
+
+## 🎨 UI & Styling
+
+* Responsive layout implemented using **Bootstrap**
+* Custom CSS for consistent design
+* Reusable navbar and footer components
+
+## 🎯 Learning Outcome
+
+This project helped me understand Angular fundamentals, routing, and component structuring while building a professional corporate website.
+
+## 👤 Author
+
+**Adhil Rasheed**
+📧 [adhilrasheed320@gmail.com](mailto:adhilrasheed320@gmail.com)
+🔗 [https://www.linkedin.com/](https://www.linkedin.com/)
+
+
+
